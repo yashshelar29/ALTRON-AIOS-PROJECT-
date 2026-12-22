@@ -1,0 +1,7 @@
+config/api_keys.json
+.env
+__pycache__/
+actions/__pycache__/
+config/__pycache__/
+memory/__pycache__/
+*.pyc

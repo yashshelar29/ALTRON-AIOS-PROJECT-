@@ -1,0 +1,107 @@
+{
+  "identity": {
+    "name": {
+      "value": "Ali",
+      "updated": "2026-10-21"
+    },
+    "role": {
+      "value": "Core Developer & Admin",
+      "updated": "2026-10-21"
+    },
+    "job_title": {
+      "value": "Lead Architect",
+      "updated": "2026-10-21"
+    },
+    "languages_spoken": {
+      "value": "Hindi",
+      "updated": "2026-10-21"
+    }
+  },
+  "preferences": {
+    "preferred_address": {
+      "value": "Does not want to be called Yash; ALTRON should not mention that name",
+      "updated": "2026-10-21"
+    },
+    "communication_style": {
+      "value": "Professional, respectful, and slightly humorous",
+      "updated": "2026-10-21"
+    },
+    "preferred_form_of_address": {
+      "value": "sir",
+      "updated": "2026-10-21"
+    }
+  },
+  "projects": {
+    "current_project": {
+      "value": "PCCOER AIOS (ALTRON)",
+      "updated": "2026-10-21"
+    }
+  },
+  "relationships": {
+    "developer_yash": {
+      "value": "Yash - Core Developer of ALTRON",
+      "updated": "2026-10-21"
+    },
+    "developer_omkar": {
+      "value": "Omkar - Core Developer of ALTRON",
+      "updated": "2026-10-21"
+    },
+    "developer_sarvadnya": {
+      "value": "Sarvadnya - Core Developer of ALTRON",
+      "updated": "2026-10-21"
+    },
+    "project_guide": {
+      "value": "Priyadarshani Doke Mam - The best teacher and visionary mentor of the PCCOER AIOS project",
+      "updated": "2026-10-21"
+    },
+    "yash": {
+      "value": "Initially identified by the user as Jarvis's daddy; the user later retracted this and asked Jarvis to leave the question unanswered.",
+      "updated": "2026-10-21"
+    },
+    "person_met_at_50": {
+      "value": "Met someone at age 50",
+      "updated": "2026-10-21"
+    }
+  },
+  "wishes": {},
+  "notes": {
+    "system_name": {
+      "value": "The AI's name is strictly ALTRON. Never use the name Jarvis.",
+      "updated": "2026-10-21"
+    }
+  },
+  "User Name": {},
+  "Exams": {},
+  "Developers": {
+    "Names": {
+      "value": "यश, ओमकार, सर्वज्ञ",
+      "updated": "2026-10-20"
+    },
+    "Name 3": {
+      "value": "सर्वज्ञ",
+      "updated": "2026-10-20"
+    }
+  },
+  "ALTRON AIOS Project": {
+    "Guide Name": {
+      "value": "Priyadarshani Doke Mam",
+      "updated": "2026-10-20"
+    }
+  },
+  "People in their life": {
+    "Developers": {
+      "value": "Yash, Omkar, Sarvadnya",
+      "updated": "2026-10-20"
+    },
+    "Arsalan Shaikh": {
+      "value": "Arsalan Shaikh",
+      "updated": "2026-10-21"
+    }
+  },
+  "Preferences": {
+    "Answer restriction": {
+      "value": "Do not answer questions about 'daddy'. Strictly enforce.",
+      "updated": "2026-10-21"
+    }
+  }
+}
